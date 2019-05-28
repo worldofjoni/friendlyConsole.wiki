@@ -29,8 +29,10 @@ With friendlyConsole you can change the text color aud the background color and 
 Changeing the color is like working with a brush: First you have to choose the color and then you have to draw.
 There are two ways to change color:
 1. if you use `iostream` you can just "stream" the color:
+
 `std::cout << fc::color(RED) << fc::backColor(BULE_LIGHT) << "Hello World!" << std::endl;`
 2. if you don't you can just change color before printing:
+
 `fc::setColor(RED);`
 `fc::setBackgroundColor(BLUE);`
 `printf("Hello World!");`
