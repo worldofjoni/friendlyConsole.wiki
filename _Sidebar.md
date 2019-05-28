@@ -1,4 +1,4 @@
 # Navigation
 * General
-* How to install
+* [How to Install](https://github.com/worldofjoni/friendlyConsole/wiki/How-to-Install)
 * How to use _friendlyConsole_
