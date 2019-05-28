@@ -1,7 +1,7 @@
 Welcome to the **_friendlyConsole_** Wiki!
 
 # Content
-1. General
+1. [General](https://github.com/worldofjoni/friendlyConsole/wiki#general)
 2. How to install
 3. How to use _friendlyConsole_ functions
 
