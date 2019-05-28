@@ -1,11 +1,11 @@
-Welcome to the **_friendlyConsole_** Wiki!
+# Welcome to the friendlyConsole Wiki!
 
-# Content
-1. [General](https://github.com/worldofjoni/friendlyConsole/wiki#general)
-2. [How to install](https://github.com/worldofjoni/friendlyConsole/wiki#how-to-install)
-3. [How to use _friendlyConsole_ functions](https://github.com/worldofjoni/friendlyConsole/wiki#how-to-use-friendlyconsole-functions)
+## Content
+1. [General](#general)
+2. [How to install](#how-to-install)
+3. [How to use friendlyConsole functions](#how-to-use-friendlyconsole-functions)
 
-# General
+## General
 This C++ Windows library for VisualStudio allows you to use lots of (non-)console features more easily, including:
 * Change console text & background color
 * Change console title, size and position
@@ -15,6 +15,12 @@ This C++ Windows library for VisualStudio allows you to use lots of (non-)consol
 * Open file explorer or internet browser
 * Check passively for keypress
 
-# How to Install
+## How to install
+Just copy the folder named `friedlyConsole` containing the `friendlyConsole.cpp` and `friendlyConsole.hpp` into your project folder (where your other _.cpp_ files go). Then add the two files to yout VisualStudio (VS) project by simply dragging them onto your project explorer in VS.
+Include the following into the file in which you want to use the library:
 
-# How to use _friendlyConsole_ functions
+`#include "friendlyConsoel/friendlyConsole.hpp"`
+
+You should make sure that precompiled headers are disabled for the `friendlyConsole.cpp` as they are not implemented in the library. To do that select the `friendlyConsole.cpp` int the project explorer window, rightclick it and select _propertys_. Then go to _C/C++_ and then to _Precompiled Headers_. There you should find the option to 
+
+## How to use friendlyConsole functions
