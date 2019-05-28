@@ -34,5 +34,7 @@ There are two ways to change color:
 2. if you don't you can just change color before printing:
 
 `fc::setColor(RED);`
+
 `fc::setBackgroundColor(BLUE);`
+
 `printf("Hello World!");`
