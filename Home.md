@@ -14,3 +14,7 @@ This C++ Windows library allows you to use lots of (non-)console features more e
 * Create BEEP sounds or play WAV-files
 * Open file explorer or internet browser
 * Check passively for keypress
+
+# How to Install
+
+# How to use _friendlyConsole_ functions
