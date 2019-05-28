@@ -54,6 +54,12 @@ There are the following colors available:<br>
 `YELLOW`
 `WHITE`
 ### Clear screen with color
-You can also clear the screen with friendlyConsole:
-fc::clearScreen(); // just clears the screen (Sets all to ' ')
-fc::clearScreen(BLUE); // clears the screen and sets the background everywhere to BLUE
+You can also clear the screen with friendlyConsole:<br>
+`fc::clearScreen(); // just clears the screen (Sets all to ' ')`<br>
+`fc::clearScreen(BLUE); // clears the screen and sets the background everywhere to BLUE`<br>
+### Set Title
+Sets the Console's title<br>
+`fc::setTitle("My Console");`<br>
+### Cursor Controll
+You can set the cursor's position using the following command:<br>
+`fc::setCursorPos(0,0); // sets the cursor to the top left corner`<br>
