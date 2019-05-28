@@ -28,13 +28,28 @@ You should make sure that precompiled headers are disabled for the `friendlyCons
 With friendlyConsole you can change the text color aud the background color and that for every character individuately.
 Changeing the color is like working with a brush: First you have to choose the color and then you have to draw.
 There are two ways to change color:
-1. if you use `iostream` you can just "stream" the color:
-
+1. if you use `iostream` you can just "stream" out the color:<br>
 `std::cout << fc::color(RED) << fc::backColor(BULE_LIGHT) << "Hello World!" << std::endl;`
-2. if you don't you can just change color before printing:
-
-`fc::setColor(RED);`
-
-`fc::setBackgroundColor(BLUE);`
-
-`printf("Hello World!");`
+2. if you don't you can just change color before printing: <br>
+`fc::setColor(RED);`<br>
+`fc::setBackgroundColor(BLUE);`<br>
+`printf("Hello World!");`<br>
+### Color variable and different colors
+To store a color just use the color datatype `fc::Color`.
+There are the following colors available:<br>
+`BLACK`
+`BLUE_DARK`
+`GREEN_DARK`
+`CYAN_DARK`
+`RED_DARK`
+`MAGENTA_DARK`
+`YELLOW_DARK`
+`LIGHT_GRAY`
+`DARK_GRAY`
+`BLUE`
+`GREEN`
+`CYAN`
+`RED`
+`MAGENTA`
+`YELLOW`
+`WHITE`
