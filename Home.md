@@ -53,3 +53,7 @@ There are the following colors available:<br>
 `MAGENTA`
 `YELLOW`
 `WHITE`
+### Clear screen with color
+You can also clear the screen with friendlyConsole:
+fc::clearScreen(); // just clears the screen (Sets all to ' ')
+fc::clearScreen(BLUE); // clears the screen and sets the background everywhere to BLUE
