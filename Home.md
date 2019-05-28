@@ -21,6 +21,7 @@ Include the following into the file in which you want to use the library:
 
 `#include "friendlyConsoel/friendlyConsole.hpp"`
 
-You should make sure that precompiled headers are disabled for the `friendlyConsole.cpp` as they are not implemented in the library. To do that select the `friendlyConsole.cpp` int the project explorer window, rightclick it and select _propertys_. Then go to _C/C++_ and then to _Precompiled Headers_. There you should find the option to 
+You should make sure that precompiled headers are disabled for the `friendlyConsole.cpp` as they are not implemented in the library. To do that select the `friendlyConsole.cpp` int the project explorer window, rightclick it and select _propertys_. Then go to _C/C++_ and then to _Precompiled Headers_. There you should find the option to set _Precompiled Headers_ to _Not Use_.
 
 ## How to use friendlyConsole functions
+### Change Colors
