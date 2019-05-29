@@ -60,6 +60,6 @@ You can also clear the screen with friendlyConsole:<br>
 ### Set Title
 Sets the Console's title<br>
 `fc::setTitle("My Console");`<br>
-### Cursor Controll
+### Cursor Control
 You can set the cursor's position using the following command:<br>
 `fc::setCursorPos(0,0); // sets the cursor to the top left corner`<br>
