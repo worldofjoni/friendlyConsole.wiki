@@ -8,6 +8,7 @@
 ## General
 This C++ Windows library for VisualStudio allows you to use lots of (non-)console features more easily, including:
 * Change console text & background color
+* Set the console font and font size
 * Change console title, size and position
 * Get random numbers and wait for specified amount of time
 * Change console cursor position and disable it (make it invisible)
@@ -57,6 +58,13 @@ There are the following colors available:<br>
 You can also clear the screen with friendlyConsole:<br>
 `fc::clearScreen(); // just clears the screen (Sets all to ' ')`<br>
 `fc::clearScreen(BLUE); // clears the screen and sets the background everywhere to BLUE`<br>
+### Set Font and Font Size
+Sets the console's font and it's size <br>
+`fc::setFont(F_RASTERFONT);`<br>
+`fc::serFontSize(8, 8);`<br>
+or for not rasterfont:
+`fc::setFontSize(12);`<br>
+The following fonts are available: <br>
 ### Set Title
 Sets the Console's title<br>
 `fc::setTitle("My Console");`<br>
