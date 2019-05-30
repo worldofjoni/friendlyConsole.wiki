@@ -59,10 +59,10 @@ You can also clear the screen with friendlyConsole:<br>
 `fc::clearScreen(); // just clears the screen (Sets all to ' ')`<br>
 `fc::clearScreen(BLUE); // clears the screen and sets the background everywhere to BLUE`<br>
 ### Set Font and Font Size
-Sets the console's font and it's size <br>
+To set the console's font and font size: <br>
 `fc::setFont(F_RASTERFONT);`<br>
 `fc::serFontSize(8, 8);`<br>
-or for not rasterfont:
+Or for other fonts than rasterfont:<br>
 `fc::setFontSize(12);`<br>
 The following fonts are available: <br>
 ### Set Title
