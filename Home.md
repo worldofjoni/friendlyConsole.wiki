@@ -65,6 +65,13 @@ To set the console's font and font size: <br>
 Or for other fonts than rasterfont:<br>
 `fc::setFontSize(12);`<br>
 The following fonts are available: <br>
+`F_RASTERFONT`
+`F_CONSOLAS`
+`F_COURIER_NEW`
+`F_LUCIDA_CONSOLE`
+`F_MS_GOTHIC`
+`F_N_SIM_SUN`
+`F_SIM_SUN_EXT_B`
 ### Set Title
 Sets the Console's title<br>
 `fc::setTitle("My Console");`<br>
