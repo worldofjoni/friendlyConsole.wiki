@@ -20,7 +20,7 @@ This C++ Windows library for VisualStudio allows you to use lots of (non-)consol
 Just copy the folder named `friedlyConsole` containing the `friendlyConsole.cpp` and `friendlyConsole.hpp` into your project folder (where your other _.cpp_ files go). Then add the two files to yout VisualStudio (VS) project by simply dragging them onto your project explorer in VS.
 Include the following into the file in which you want to use the library:
 
-`#include "friendlyConsoel/friendlyConsole.hpp"`
+`#include "friendlyConsole/friendlyConsole.hpp"`
 
 You should make sure that precompiled headers are disabled for the `friendlyConsole.cpp` as they are not implemented in the library. To do that select the `friendlyConsole.cpp` int the project explorer window, rightclick it and select _propertys_. Then go to _C/C++_ and then to _Precompiled Headers_. There you should find the option to set _Precompiled Headers_ to _Not Use_.
 
